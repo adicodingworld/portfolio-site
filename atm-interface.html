@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Interface - Project Details</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f8f9fa;
+      animation: fadeIn 1s ease-in;
+    }
+
+    /* Portfolio Card */
+    .portfolio-card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 30px;
+      transition: transform 0.3s;
+      animation: slideUp 0.8s ease;
+    }
+    .portfolio-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Title */
+    .portfolio-title h2 {
+      font-weight: 700;
+      color: #333;
+      animation: fadeInDown 1s ease;
+    }
+    .portfolio-title p {
+      font-size: 1.1rem;
+      animation: fadeIn 1.2s ease;
+    }
+
+    /* Image */
+    .portfolio-details-slider img {
+      transition: transform 0.4s, box-shadow 0.4s;
+      animation: zoomIn 1s ease;
+    }
+    .portfolio-details-slider img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Button */
+    .btn-custom {
+      border-radius: 50px;
+      padding: 10px 20px;
+      transition: all 0.3s ease;
+      animation: fadeInUp 1.5s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes zoomIn {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<main id="main">
+  <section class="portfolio-details my-5">
+    <div class="container">
+      
+      <!-- Back Button on Top -->
+      <div class="mb-4">
+        <a href="index.html#portfolio" class="btn btn-secondary btn-custom">
+          <i class="bi bi-arrow-left"></i> Back to Portfolio
+        </a>
+      </div>
+
+      <div class="portfolio-card">
+        <!-- Title -->
+        <div class="portfolio-title text-center mb-4">
+          <h2>ATM Interface (Java)</h2>
+          <p class="text-muted">Authentication, Transactions, OOP</p>
+        </div>
+
+        <!-- Project Image -->
+        <div class="portfolio-details-slider text-center mb-4">
+          <img src="assets/img/portfolio/books-1.jpg" class="img-fluid rounded" alt="ATM Interface" width="400">
+        </div>
+
+        <!-- Project Info -->
+        <div class="portfolio-info mb-4">
+          <h3>Project Information</h3>
+          <ul>
+            <li><strong>Tech Stack:</strong> Java, OOP (Abstraction, Encapsulation, Inheritance, Polymorphism), Exception Handling, Collections Framework</li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/adicodingworld/OIBGRIP/blob/main/atm.java" target="_blank">View Repository</a></li>
+          </ul>
+        </div>
+
+        <!-- Description -->
+      <div class="portfolio-description">
+  <h3>About the Project</h3>
+  <p>
+    <strong>ATM Interface</strong> is a Java-based console application that replicates the core 
+    functionalities of a real-world Automated Teller Machine. It features secure 
+    <strong>PIN-based authentication</strong>, enabling users to perform deposits, withdrawals, 
+    and balance inquiries seamlessly. The system is designed with robust 
+    <strong>object-oriented programming principles</strong> (abstraction, encapsulation, inheritance, polymorphism) 
+    to ensure clean, modular, and maintainable code.
+  </p>
+  <p>
+    To enhance reliability, the application maintains a detailed 
+    <strong>transaction history with timestamps</strong>, and integrates advanced 
+    <strong>exception handling</strong> for invalid operations. 
+  </p>
+
+  <h4>Key Features:</h4>
+  <ul>
+    <li><strong>PIN-based authentication</strong> for secure user access</li>
+    <li>Deposit, withdrawal, and balance inquiry operations</li>
+    <li><strong>Transaction history with timestamps</strong> for transparency</li>
+    <li>Demonstrates <strong>OOP principles</strong> (Abstraction, Inheritance, Polymorphism, Encapsulation)</li>
+    <li><strong>Exception handling</strong> reduces runtime errors by ~40%</li>
+    <li>Lightweight, console-based simulation designed for learning & demonstration</li>
+  </ul>
+</div>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

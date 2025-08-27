@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradeSphere - Project Details</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f8f9fa;
+      animation: fadeIn 1s ease-in;
+    }
+
+    /* Card Styling */
+    .portfolio-card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 30px;
+      animation: slideUp 0.8s ease;
+    }
+
+    /* Title */
+    .portfolio-title h2 {
+      font-weight: 700;
+      color: #333;
+      animation: fadeInDown 1s ease;
+    }
+    .portfolio-title p {
+      font-size: 1.1rem;
+      animation: fadeIn 1.2s ease;
+    }
+
+    /* Image */
+    .portfolio-details-slider img {
+      transition: transform 0.4s, box-shadow 0.4s;
+      animation: zoomIn 1s ease;
+    }
+    .portfolio-details-slider img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Info + Description */
+    .portfolio-info, 
+    .portfolio-description {
+      animation: fadeInUp 1.4s ease;
+    }
+
+    /* Button */
+    .btn-custom {
+      border-radius: 50px;
+      padding: 10px 20px;
+      transition: all 0.3s ease;
+      animation: fadeInUp 1.5s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes zoomIn {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<main id="main">
+  <section class="portfolio-details my-5">
+    <div class="container">
+
+      <!-- Back Button -->
+      <div class="mb-4">
+        <a href="index.html#portfolio" class="btn btn-secondary btn-custom">
+          <i class="bi bi-arrow-left"></i> Back to Portfolio
+        </a>
+      </div>
+
+      <div class="portfolio-card">
+        <!-- Title -->
+        <div class="portfolio-title text-center my-4">
+          <h2>TradeSphere</h2>
+          <p class="text-muted">Intraday Trading Platform</p>
+        </div>
+
+        <!-- Image -->
+        <div class="portfolio-details-slider text-center mb-4">
+          <img src="assets/img/portfolio/product-1.jpg" class="img-fluid rounded" alt="TradeSphere" width="300">
+        </div>
+
+        <!-- Info -->
+        <div class="portfolio-info mb-4">
+          <h3>Project Information</h3>
+          <ul>
+            <li><strong>Tech Stack:</strong> Java, Spring Boot, REST API, React.js, MySQL, C#, Entity Framework, 
+              Angel One SmartAPI (Real-Time Stock Data), Chart.js, ApexCharts, JWT Authentication, Microservices
+            </li>
+            <li><strong>GitHub:</strong> 
+              <a href="https://github.com/adicodingworld/TradeSphere.git" target="_blank">View Repository</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Description -->
+       <div class="portfolio-description">
+  <h3>About the Project</h3>
+  <p>
+    <strong>TradeSphere</strong> is a high-performance intraday trading platform 
+    designed to simplify and optimize stock trading. It integrates real-time 
+    market data, intelligent analytics, and a modern user interface, enabling 
+    traders to access and visualize live OHLC (Open, High, Low, Close) data 
+    with sub-second refresh rates.
+  </p>
+  <p>
+    The platform leverages <strong>Angel One SmartAPI</strong> for fetching 
+    live market data and integrates <strong>FinBERT LLM</strong> for 
+    sentiment analysis of financial news, improving decision-making accuracy 
+    by <strong>~35%</strong>. Optimized data pipelines reduce API latency 
+    by <strong>40%</strong>, ensuring faster trade insights and real-time 
+    responsiveness even under heavy load.
+  </p>
+  <p>
+    <strong>Role-based access control</strong> ensures platform security and 
+    accountability. Analysts can review stock data and generate insights, while 
+    admins verify and approve analysts, maintaining platform reliability. 
+    With scalable microservices, optimized storage, and intelligent analytics, 
+    TradeSphere delivers a professional-grade, secure, and scalable trading experience.
+  </p>
+
+  <h4>Key Features:</h4>
+  <ul>
+    <li>Real-time stock analytics and live OHLC data with <strong>sub-second refresh rate</strong></li>
+    <li>Interactive chart visualizations (OHLC, candlestick, trendlines)</li>
+    <li>Integrated <strong>FinBERT LLM</strong> for sentiment-driven trading insights</li>
+    <li>Optimized pipelines reducing API latency by <strong>40%</strong></li>
+    <li>Role-based authentication for traders, analysts, and admins</li>
+    <li>Analyst approval system managed by admin for accountability</li>
+    <li>Secure MySQL storage with JWT authentication</li>
+    <li>Scalable <strong>microservices-based backend</li>
+  </ul>
+</div>
+        
+      </div>
+
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodePlay - Project Details</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f8f9fa;
+      animation: fadeIn 1s ease-in;
+    }
+
+    /* Card Container */
+    .portfolio-card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 30px;
+      animation: slideUp 0.8s ease;
+    }
+
+    /* Title */
+    .portfolio-title h2 {
+      font-weight: 700;
+      color: #333;
+      animation: fadeInDown 1s ease;
+    }
+    .portfolio-title p {
+      font-size: 1.1rem;
+      animation: fadeIn 1.2s ease;
+    }
+
+    /* Image */
+    .portfolio-details-slider img {
+      transition: transform 0.4s, box-shadow 0.4s;
+      animation: zoomIn 1s ease;
+    }
+    .portfolio-details-slider img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Info + Description */
+    .portfolio-info, 
+    .portfolio-description {
+      animation: fadeInUp 1.4s ease;
+    }
+
+    /* Button */
+    .btn-custom {
+      border-radius: 50px;
+      padding: 10px 20px;
+      transition: all 0.3s ease;
+      animation: fadeInUp 1.5s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes zoomIn {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<main id="main">
+  <section class="portfolio-details my-5">
+    <div class="container">
+
+      <!-- Back Button on Top -->
+      <div class="mb-4">
+        <a href="index.html#portfolio" class="btn btn-secondary btn-custom">
+          <i class="bi bi-arrow-left"></i> Back to Portfolio
+        </a>
+      </div>
+
+      <div class="portfolio-card">
+        <!-- Title -->
+        <div class="portfolio-title text-center my-4">
+          <h2>CodePlay</h2>
+          <p class="text-muted">Online Multi-Language Code Runner</p>
+        </div>
+
+        <!-- Image -->
+        <div class="portfolio-details-slider text-center mb-4">
+          <img src="assets/img/portfolio/app-1.png" class="img-fluid rounded" alt="CodePlay" width="450">
+        </div>
+
+        <!-- Project Info -->
+        <div class="portfolio-info mb-4">
+          <h3>Project Information</h3>
+          <ul>
+            <li><strong>Tech Stack:</strong> Java, Spring Boot, REST API, Docker, React.js, MySQL, JWT Authentication</li>
+            <li><strong>GitHub:</strong> 
+              <a href="https://github.com/adicodingworld/CodePlay.git" target="_blank">View Repository</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Description -->
+      <div class="portfolio-description">
+  <h3>About the Project</h3>
+  <p>
+    <strong>CodePlay</strong> is a full-stack, interactive web-based coding platform that allows users to 
+    <strong>write, compile, and execute code in 4+ programming languages (C, C++, Java, Python)</strong> 
+    in real-time. The system leverages <strong>Docker containerization</strong> to ensure isolated and 
+    secure execution environments, enabling safe multi-user code compilation with zero cross-session interference.
+  </p>
+  <p>
+    Optimized compilation pipelines reduced execution latency by <strong>~30%</strong>, ensuring 
+    sub-second feedback even under heavy load. The platform includes a structured library of 
+    problem sets organized by topic and difficulty, supporting both beginner-friendly learning 
+    and advanced competitive programming practice. 
+  </p>
+  <p>
+    With a modern editor featuring syntax highlighting, REST API-based compilation, and 
+    <strong>role-based JWT authentication</strong>, CodePlay delivers a scalable and 
+    production-grade coding experience.
+  </p>
+
+  <h4>Key Features:</h4>
+  <ul>
+    <li>Supports multiple languages: C, C++, Java, Python</li>
+    <li>Optimized real-time code execution with <strong>~30% faster response times</strong></li>
+    <li>Secure <strong>Docker-based isolated environments</strong> for safe execution</li>
+    <li>Built-in editor with syntax highlighting and instant output display</li>
+    <li>REST API for multi-language compilation and execution</li>
+    <li>Curated problem sets by <strong>topic & difficulty</strong> for skill growth</li>
+    <li>Role-based authentication with <strong>JWT security</strong></li>
+    <li>Scalable backend supporting</li>
+  </ul>
+</div>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

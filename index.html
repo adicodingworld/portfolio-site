@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Aditya Kalaskar — Portfolio</title>
+  <meta content="Portfolio of Aditya Kalaskar — Full-Stack Developer (Java, Spring Boot, React.js, MySQL)." name="description">
+  <meta content="Aditya Kalaskar, Java, Spring Boot, React, Full Stack, Portfolio, Pune, C-DAC, PG-DAC" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+<!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+<style>
+    .sitename {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      color: black;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .navmenu ul li a {
+      font-weight: 500;
+    }
+
+    /* Custom CTA Buttons */
+    .cta-btn {
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      color: #fff !important;
+      text-decoration: none;
+      display: inline-block;
+      background: linear-gradient(135deg, #06b6d4, #3b82f6);
+      box-shadow: 0 4px 12px rgba(0, 200, 255, 0.4);
+      transition: all 0.3s ease;
+    }
+    .cta-btn:hover {
+      transform: translateY(-4px) scale(1.05);
+      background: linear-gradient(135deg, #0891b2, #2563eb);
+      box-shadow: 0 6px 20px rgba(0, 200, 255, 0.6);
+    }
+
+    /* Resume Button - Different Gradient */
+    .resume-btn {
+      background: linear-gradient(135deg, #ec4899, #ef4444);
+      box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
+    }
+    .resume-btn:hover {
+      background: linear-gradient(135deg, #db2777, #dc2626);
+      box-shadow: 0 6px 20px rgba(239, 68, 68, 0.6);
+    }
+
+    /* Blinking Cursor */
+    .blinking-cursor {
+      display: inline-block;
+      margin-left: 2px;
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #22d3ee;
+      animation: blink 1s infinite;
+    }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="profile-img">
+      <img src="assets/img/my-profile-img.png" alt="Profile photo of Aditya Kalaskar" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <h1 class="sitename">Aditya Kalaskar</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <a href="https://github.com/adicodingworld" class="github" target="_blank" rel="noreferrer"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/aditya-kalaskar-1593a1239" class="linkedin" target="_blank" rel="noreferrer"><i class="bi bi-linkedin"></i></a>
+      <a href="mailto:adityakalaskar9596@gmail.com" class="envelope"><i class="bi bi-envelope"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i> Home</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="#skills"><i class="bi bi-bar-chart-steps navicon"></i> Skills</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Projects</a></li>
+        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Expertise</a></li>
+        <li><a href="#achievements"><i class="bi bi-trophy navicon"></i> Achievements</a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- End Header -->
+
+  <main class="main">
+<!-- Hero Section -->
+<section id="hero" class="hero section dark-background relative overflow-hidden">
+  
+  <!-- Background Image with Overlay -->
+  <img src="assets/img/hero-bg.jpg" alt="Hero Background" 
+       class="absolute inset-0 w-full h-full object-cover opacity-80">
+  <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent"></div>
+
+  <!-- Hero Content -->
+  <div class="container relative z-10 flex flex-col items-start justify-center min-h-screen px-6" 
+       data-aos="fade-up" data-aos-delay="100">
+    
+    <!-- Add Google Fonts in your <head> -->
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+
+<!-- Stylish Developer Name -->
+<h2 class="text-5xl md:text-6xl font-bold text-white drop-shadow-lg tracking-wide">
+  <span class="font-['Orbitron']">Aditya</span> 
+  <span class="text-cyan-400 font-['Fira_Code']">Kalaskar</span>
+</h2>
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Typed Text -->
+<p class="mt-4 text-xl md:text-2xl font-mono text-gray-200">
+  I'm
+  <span 
+    class="typed font-semibold bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent drop-shadow-md"
+    data-typed-items="Full-Stack Developer 🚀, Java and Spring Boot Enthusiast ☕, React.js Frontend Crafter 🎨, API and Microservices Architect 🔗, Problem Solver and Debugger 🛠️, Lifelong Learner 📚, Future Tech Leader 🌟">
+  </span>
+  <span class="blinking-cursor text-cyan-300">|</span>
+</p>
+
+<style>
+  /* Apply developer-like coding font */
+  .font-mono {
+    font-family: 'Fira Code', monospace;
+  }
+
+  /* Blinking cursor animation */
+  .blinking-cursor {
+    animation: blink 1s infinite;
+  }
+  @keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+  }
+</style>
+
+<!-- CTA Buttons -->
+<div class="mt-6 flex flex-col sm:flex-row sm:flex-wrap gap-4">
+  <!-- Left group: Work + Contact -->
+  <div class="flex gap-4">
+    <!-- View My Work -->
+    <a href="#portfolio" 
+       class="px-6 py-3 bg-cyan-500 text-white font-medium rounded-full shadow-lg 
+              hover:bg-cyan-600 hover:scale-105 transition-transform duration-300">
+      🚀 View My Work
+    </a>
+
+    <!-- Contact Me -->
+    <a href="#contact" 
+       class="px-6 py-3 bg-cyan-500 text-white font-medium rounded-full shadow-lg 
+              hover:bg-cyan-600 hover:scale-105 transition-transform duration-300">
+      📩 Contact Me
+    </a>
+  </div>
+
+<!-- Resume button below -->
+<a href="https://drive.google.com/file/d/1e0lh1sFoXDe79pjB4v-3ltcjxRLcvEMU/view?usp=drive_link" 
+   target="_blank"
+   style="
+     display: inline-block;
+     padding: 8px 16px; /* smaller size */
+     background: linear-gradient(135deg, #4facfe, #00f2fe, #7367f0); /* new colors */
+     color: white;
+     font-weight: 600;
+     font-size: 14px; /* smaller font */
+     text-decoration: none;
+     border-radius: 30px;
+     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+     transition: all 0.3s ease-in-out;
+   "
+   onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 18px rgba(0,0,0,0.3)';"
+   onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)';">
+   📄 Resume
+</a>
+
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Blinking Cursor Animation
+<style>
+  .blinking-cursor {
+    display: inline-block;
+    margin-left: 4px; /* a bit more spacing */
+    font-weight: bold;
+    font-size: 1.25rem; /* slightly smaller for balance */
+    color: #0ea5e9; /* Tailwind's sky-500 for a softer cyan */
+    animation: blink 1s step-start infinite;
+  }
+
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+</style> -->
+
+
+<!-- About Section -->
+<section id="about" class="about section">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p>
+      Passionate and results-driven <strong>Full-Stack Developer</strong> specializing in 
+      <strong>Java, Spring Boot, React.js, MySQL and Docker</strong>. 
+      I thrive on designing scalable web applications, developing robust RESTful APIs, and 
+      crafting user-friendly interfaces with clean architecture and performance in mind.
+    </p>
+  </div>
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="row gy-4 justify-content-center align-items-center">
+      
+      <!-- Profile Image -->
+      <div class="col-lg-4 text-center">
+        <img src="assets/img/my-profile-img.png" class="img-fluid rounded-circle shadow-lg" alt="Aditya Kalaskar" width="300">
+      </div>
+      
+      <!-- Profile Content -->
+      <div class="col-lg-8 content">
+        <h2 class="mb-3">Full-Stack Developer</h2>
+        <h6 class="text-muted mb-4">(Java • Spring Boot • React.js • MySQL • Docker • REST APIs • Microservices • JUnit)</h6>
+        
+        <p class="fst-italic mb-4">
+          From APIs to UI, I build end-to-end solutions with a focus on 
+          <strong>clean code</strong>, <strong>scalable architecture</strong>, 
+          and <strong>seamless user experience</strong>.
+        </p>
+
+        <!-- Personal Details -->
+        <div class="row">
+          <div class="col-lg-6">
+            <ul>
+              <li><i class="bi bi-person"></i> <strong>Name:</strong> <span>Aditya Kalaskar</span></li>
+              <li><i class="bi bi-geo-alt"></i> <strong>Address:</strong> <span>Prabhat Road, Deccan, Pune</span></li>
+              <li><i class="bi bi-phone"></i> <strong>Phone:</strong> <span>+91 9359885348</span></li>
+              <li><i class="bi bi-building"></i> <strong>City:</strong> <span>Pune, India</span></li>
+            </ul>
+          </div>
+          <div class="col-lg-6">
+            <ul>
+              <li><i class="bi bi-mortarboard"></i> <strong>Degree:</strong> 
+                <span>B.E. Computer Engineering</span>
+              </li>
+              <li><i class="bi bi-award"></i> <strong>Post Graduate:</strong> 
+                <span>PG-DAC (CDAC Pune)</span>
+              </li>
+              <li><i class="bi bi-envelope"></i> <strong>Email:</strong> 
+                <span>adityakalaskar9596@gmail.com</span>
+              </li>
+              <li><i class="bi bi-github"></i> <strong>GitHub:</strong> 
+                <span><a href="https://github.com/adicodingworld" target="_blank">github.com/adicodingworld</a></span>
+              </li>
+              <li><i class="bi bi-linkedin"></i> <strong>LinkedIn:</strong> 
+                <span><a href="https://www.linkedin.com/in/aditya-kalaskar-1593a1239" target="_blank">linkedin.com/in/aditya-kalaskar</a></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Highlight Projects -->
+        <p class="mt-4">
+          I’ve built <strong>production-ready projects</strong> including 
+          <span class="text-primary">TradeSphere</span> (real-time trading analytics), 
+          <span class="text-primary">CodePlay</span> (multi-language online IDE), 
+          <span class="text-primary">SparcleStore</span> (e-commerce platform), and a 
+          <span class="text-primary">blockchain-based authentication system</span>.  
+          I love <strong>learning new technologies</strong>, 
+          <strong>collaborating with teams</strong>, and 
+          <strong>delivering impactful software solutions</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /About Section -->
+
+    <!-- Stats Section (customized) -->
+    <section id="stats" class="stats section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item">
+              <i class="bi bi-journal-richtext"></i>
+              <span data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1" class="purecounter"></span>
+              <p><strong>Projects</strong> <span>full-stack & APIs</span></p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item">
+              <i class="bi bi-award"></i>
+              <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>
+              <p><strong>Certifications</strong> <span>HTML/CSS/JS, C++, Java, Blockchain, React, MySQL</span></p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item">
+              <i class="bi bi-clock-history"></i>
+              <span data-purecounter-start="0" data-purecounter-end="300" data-purecounter-duration="1" class="purecounter"></span>
+              <p><strong>Coding Hours</strong> <span>practice & projects</span></p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item">
+              <i class="bi bi-people"></i>
+              <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" class="purecounter"></span>
+              <p><strong>Team Roles</strong> <span>internships & leadership</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /Stats Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Skills</h2>
+        <p>Core stack: Java • Spring Boot • React.js • MySQL • REST APIs • Docker</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row skills-content skills-animation">
+          <div class="col-lg-6">
+            <div class="progress">
+              <span class="skill"><span>Java</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>Spring Boot / Spring MVC / Hibernate</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>REST APIs & Microservices</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="progress">
+              <span class="skill"><span>React.js / JavaScript / HTML5 / CSS3</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>MySQL / Database Design</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>Docker / Maven / JUnit / Postman</span> <i class="val">75%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /Skills Section -->
+
+
+    <!-- Resume Section -->
+<section id="resume" class="resume section bg-light py-5">
+  <div class="container" data-aos="fade-up">
+    <!-- Title -->
+    <div class="section-title text-center mb-5">
+      <h2 class="fw-bold">Resume</h2>
+      <p class="text-muted">Full-Stack Developer with hands-on experience in building scalable web applications, RESTful APIs, and modern frontend solutions. Skilled in <strong>Java, Spring Boot, React.js, and MySQL</strong> with strong problem-solving abilities.</p>
+    </div>
+
+    <div class="row gy-5">
+      <!-- Left Column -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        
+        <!-- Summary -->
+        <h3 class="resume-title">Summary</h3>
+        <div class="resume-item pb-0 shadow-sm p-3 rounded bg-white">
+          <h4 class="fw-bold">Aditya Kalaskar</h4>
+          <p><em>Passionate full-stack developer skilled in <strong> Java, Spring Boot, React.js, MySQL and Docker</strong>. Experienced in building scalable web apps, RESTful APIs, and dynamic user-friendly interfaces.</em></p>
+
+          <ul class="list-unstyled">
+            <li><i class="bi bi-geo-alt-fill text-primary"></i> Prabhat Road, Deccan, Pune</li>
+            <li><i class="bi bi-phone-fill text-primary"></i> +91 9359885348</li>
+            <li><i class="bi bi-envelope-fill text-primary"></i> adityakalaskar9596@gmail.com</li>
+          </ul>
+        </div>
+
+      <!-- Education -->
+<h3 class="resume-title mt-4">🎓 Education</h3>
+
+<div class="resume-item shadow-sm p-3 mb-3 rounded bg-white">
+  <h4>📘 PG-DAC — Post Graduate Diploma in Advanced Computing</h4>
+  <h5 class="text-muted">Aug 2024 – Feb 2025</h5>
+  <p><em><strong>Centre for Development of Advanced Computing (CDAC)</strong></em></p>
+  <p><em>KNOW-IT, C-DAC ACTS (ATC), Pune</em></p>
+  <p><strong>🏅 Grade:</strong> A (78.75%)</p>
+</div>
+
+<div class="resume-item shadow-sm p-3 mb-3 rounded bg-white">
+  <h4>💻 B.E. — Computer Engineering</h4>
+  <h5 class="text-muted">2020 – 2024</h5>
+  <p><em>MVP Samaj's KBT College of Engineering, Nashik</em></p>
+  <p><strong>📊 CGPA:</strong> 9.01 (<strong>"First Class with Distinction"</strong>)</p>
+</div>
+
+<div class="resume-item shadow-sm p-3 mb-3 rounded bg-white">
+  <h4>📖 HSC — Higher Secondary Certificate</h4>
+  <h5 class="text-muted">2018 – 2020</h5>
+  <p><em>Dadasaheb Devidas Namdeo Bhole College, Bhusawal</em></p>
+  <p><strong>📈 Percentage:</strong> 73.54%</p>
+</div>
+
+<div class="resume-item shadow-sm p-3 mb-3 rounded bg-white">
+  <h4>🏫 CBSE — Secondary School</h4>
+  <h5 class="text-muted">2017 – 2018</h5>
+  <p><em>Kendriya Vidyalaya Ordnance Factory, Bhusawal</em></p>
+  <p><strong>📈 Percentage:</strong> 66.6%</p>
+</div>
+
+
+<div class="resume-item shadow-sm p-3 mb-3 rounded bg-white">
+  <h4>✨ Additional Information</h4>
+  <p><strong>🌐 Languages:</strong> English, Marathi, Hindi</p>
+  <p><strong>⚽ Extracurricular:</strong> Captain of college football team; Active member of coding club 👨‍💻</p>
+  <p><strong>🤝 Leadership & Teamwork:</strong> Directed a 4-member BE project team, improving efficiency by organizing tasks and meeting deadlines.</p>
+  <p><strong>🎯 Hobbies:</strong> Playing football, 🍳 Cooking, ⛰️ Trekking</p>
+</div> 
+
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+      <!-- Experience -->
+<h3 class="resume-title">💼 Experience</h3>
+
+<div class="resume-item shadow-sm p-3 mb-3 rounded bg-white">
+  <h4>🌐 Full Stack Developer Intern — Prodigy InfoTech</h4>
+  <h5 class="text-muted">
+    July 2024 | Remote |
+    <a href="https://drive.google.com/file/d/1nzAOj7L4MdPTbkhadKikLdapS_-wM94K/view?usp=drive_link" target="_blank">
+      📜 View Certificate
+    </a>
+  </h5>
+  <ul>
+    <li>🤝 Collaborated on full-stack development projects with <strong>Java, Spring Boot, React.js, and MySQL</strong>.</li>
+    <li>🛒 Engineered <strong>SparcleStore</strong>, a feature-rich e-commerce platform with product listings, dynamic cart management, secure checkout flows, and a user review system.</li>
+    <li>🔗 Integrated REST APIs and optimized frontend performance to deliver a <strong>responsive, scalable, and user-friendly</strong> web application.</li>
+    <li>⚡ Enhanced user experience through <strong>reusable components, efficient state management</strong>, and Agile development practices.</li>
+  </ul>
+</div>
+
+<div class="resume-item shadow-sm p-3 mb-3 rounded bg-white">
+  <h4>☕ Java Developer Intern — Oasis Infobyte</h4>
+  <h5 class="text-muted">
+    May 2022 | Remote |
+    <a href="https://drive.google.com/file/d/1WQB3clpAi6f9MXsncq45p9N_bLMAVlfb/view?usp=drive_link" target="_blank"> 📜 View Certificate</a>
+  </h5>
+  <ul>
+    <li>🏦 Designed and implemented an <strong>ATM Interface</strong> with secure authentication and transaction workflows using OOP principles.</li>
+    <li>🎮 Developed an interactive <strong>Number Guessing Game</strong> highlighting logical problem-solving, randomization, and user-centric design.</li>
+    <li>📘 Strengthened core <strong>Java fundamentals, exception handling, and clean coding practices</strong> through real-world mini-projects.</li>
+  </ul>
+</div>
+
+<div class="resume-item shadow-sm p-3 mb-3 rounded bg-white">
+  <h4>🤖 AI/ML Intern — Sachitech</h4>
+  <h5 class="text-muted">
+    2023 | Nashik |
+    <a href="https://drive.google.com/file/d/10qKFaY1KjwD3zqrATPHawH8UxBxq5STw/view?usp=drive_link" target="_blank"> 📜 View Certificate</a>
+  </h5>
+  <ul>
+    <li>📊 Gained knowledge of <strong>Artificial Intelligence</strong> and Machine Learning concepts.</li>
+    <li>🔍 Explored <strong>data analytics</strong> and worked with different learning techniques.</li>
+  </ul>
+</div>
+
+<!-- Certifications & Additional -->
+<h3 class="resume-title">📑 Additional</h3>
+
+<div class="resume-item shadow-sm p-3 rounded bg-white">
+  <h4>🏅 Certifications</h4>
+  <ul>
+    <li>🔗 <a href="https://drive.google.com/file/d/1NgnBDSRJ6PuOX8pEaYeYHTzCW3iL5Bo7/view?usp=drive_link" target="_blank"><strong>Safeguarding Products through Blockchain</strong></a> — Government Copyright Certificate</li>
+
+    <li>📜 <a href="https://drive.google.com/file/d/1WY0RpTjFVuTDh_aoGNFsa_04N2bRm1Sj/view?usp=drive_link" target="_blank"><strong>CDAC Certification</strong></a></li>
+
+    <li>🌐 <a href="https://drive.google.com/file/d/145uysXyMCo4Ydgtx451CuRl2T9uPcw6L/view?usp=drive_link" target="_blank"><strong>HTML, CSS & JavaScript</strong></a></li>
+
+    <li>💻 <a href="https://drive.google.com/file/d/1dU0R39qprYDFZD5kCOns92JNFEKdneD-/view?usp=drive_link" target="_blank"><strong>The Complete Introduction to C++ Programming</strong></a></li>
+
+    <li>☕ <a href="https://drive.google.com/file/d/186MGebM1paPnwhtJUF4VorL7GMWS1hRB/view?usp=drive_link" target="_blank"><strong>Java Training — Complete Course</strong></a></li>
+
+    <li>⛓️ <a href="https://drive.google.com/file/d/1o9_0hjbVWIaLgmPDISbQx8VPthLhg4CQ/view?usp=sharing" target="_blank"><strong>Blockchain A-Z:</strong> Build a Blockchain, a Crypto + ChatGPT Prize</a></li>
+
+    <li>⚛️ <a href="https://drive.google.com/file/d/16XtGVYkvw4_0h7n8OrnOK1Rzj-Dm1h_t/view?usp=drive_link" target="_blank"><strong>The Complete React.js Course for Beginners</strong></a></li>
+
+    <li>🗄️ <a href="https://drive.google.com/file/d/1diix9g6wWzG6kTLVygDV8_RlodiAxPbV/view?usp=drive_link" target="_blank"><strong>MySQL for Beginners</strong></a></li>
+  </ul>
+</div>
+
+
+</section>
+<!-- /Resume Section -->
+
+
+
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="portfolio section light-background">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Projects</h2>
+    <p>Featured academic & personal projects demonstrating full-stack skills, data handling, and systems design.</p>
+  </div>
+
+  <div class="container">
+    <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+     
+
+      <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+        <!-- TradeSphere -->
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/product-1.jpg" class="img-fluid" alt="TradeSphere">
+            <div class="portfolio-info">
+              <h4>TradeSphere</h4>
+              <p>Intraday trading platform with OHLC analytics & roles</p>
+              <a href="assets/img/portfolio/product-1.jpg" title="TradeSphere" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="tradesphere.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CodePlay -->
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/app-1.png" class="img-fluid" alt="CodePlay">
+            <div class="portfolio-info">
+              <h4>CodePlay</h4>
+              <p>Online multi-language code runner (Docker)</p>
+              <a href="assets/img/portfolio/app-1.png" title="CodePlay" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="codeplay.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blockchain Authenticity -->
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/branding-1.jpg" class="img-fluid" alt="Blockchain Product Authentication">
+            <div class="portfolio-info">
+              <h4>Safeguarding Products through Blockchain</h4>
+              <p>Verify genuine vs fake products via unique IDs</p>
+              <a href="assets/img/portfolio/branding-1.jpg" title="Blockchain Product Authentication" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="blockchain.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SparcleStore -->
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/app-2.jpg" class="img-fluid" alt="SparcleStore">
+            <div class="portfolio-info">
+              <h4>SparcleStore</h4>
+              <p>Full-stack e-commerce with cart & reviews</p>
+              <a href="assets/img/portfolio/app-2.jpg" title="SparcleStore" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="sparclestore.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ATM Interface -->
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/books-1.jpg" class="img-fluid" alt="ATM Interface">
+            <div class="portfolio-info">
+              <h4>ATM Interface (Java)</h4>
+              <p>Authentication, transactions, OOP principles</p>
+              <a href="assets/img/portfolio/books-1.jpg" title="ATM Interface" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="atm-interface.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Number Guessing Game -->
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/books-2.jpg" class="img-fluid" alt="Number Guessing Game">
+            <div class="portfolio-info">
+              <h4>Number Guessing Game</h4>
+              <p>Logic building & RNG practice</p>
+              <a href="assets/img/portfolio/books-2.jpg" title="Number Guessing Game" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="number-guessing.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- End Portfolio Container -->
+    </div>
+  </div>
+</section>
+
+
+<!-- /Portfolio Section -->
+    <!-- Services Section -->
+    <section id="services" class="services section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Development Expertise</h2>
+        <p>I focus on building software that’s not only functional but also scalable, maintainable, and user-friendly.</p>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon flex-shrink-0"><i class="bi bi-code-slash"></i></div>
+            <div>
+              <h4 class="title">Full-Stack Web Development</h4>
+              <p class="description">End-to-end web apps using Java, Spring Boot, React.js, and MySQL.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon flex-shrink-0"><i class="bi bi-diagram-3"></i></div>
+            <div>
+              <h4 class="title">REST APIs & Microservices</h4>
+              <p class="description">Designing secure, scalable APIs with authentication, validation, and documentation.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon flex-shrink-0"><i class="bi bi-window-stack"></i></div>
+            <div>
+              <h4 class="title">Frontend Engineering</h4>
+              <p class="description">Responsive, accessible UIs with React.js, reusable components, and state management.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
+            <div class="icon flex-shrink-0"><i class="bi bi-database"></i></div>
+            <div>
+              <h4 class="title">Database Design</h4>
+              <p class="description">Schema design, indexing, and query optimization with MySQL.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
+            <div class="icon flex-shrink-0"><i class="bi bi-box-seam"></i></div>
+            <div>
+              <h4 class="title">Docker & Dev Environments</h4>
+              <p class="description">Containerized development, reproducible builds, and environment parity.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="600">
+            <div class="icon flex-shrink-0"><i class="bi bi-shield-check"></i></div>
+            <div>
+              <h4 class="title">Testing & Quality</h4>
+              <p class="description">Unit & integration testing with JUnit and Postman collections.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /Services Section -->
+
+    
+<!-- Achievements Section -->
+<section id="achievements" class="achievements section light-background">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Achievements & Certifications</h2>
+    <p>Recognitions and certifications showcasing my skills and continuous learning journey.</p>
+  </div>
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="row gy-4">
+
+      <!-- Certificate Card -->
+      <div class="col-lg-4 col-md-6"> 
+        <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+          <i class="bi bi-award-fill text-primary display-5"></i>
+          <h5 class="mt-3">BE Project Blockchain</h5>
+          <p class="small">"Safeguarding Products through Blockchain" <br> 📜 Government of India - Copyright Certificate</p>
+          <a href="https://drive.google.com/file/d/1NgnBDSRJ6PuOX8pEaYeYHTzCW3iL5Bo7/view?usp=drive_link" target="_blank" class="btn btn-primary btn-sm mt-2">View Certificate</a>
+        </div>
+      </div>
+
+
+      
+
+
+            <div class="col-lg-4 col-md-6">
+        <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+          <i class="bi bi-mortarboard-fill text-danger display-5"></i>
+          <h5 class="mt-3">CDAC Certification</h5>
+          <p class="small">PG-DAC – Advanced Computing</p>
+          <a href="https://drive.google.com/file/d/1WY0RpTjFVuTDh_aoGNFsa_04N2bRm1Sj/view?usp=drive_link" target="_blank" class="btn btn-danger btn-sm mt-2">View Certificate</a>
+        </div>
+      </div>
+
+
+      <div class="col-lg-4 col-md-6">
+  <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+    <i class="bi bi-award-fill text-success display-5"></i>
+    <h5 class="mt-3">Sponsorship Certificate</h5>
+    <p class="small">Recognized for Sponsorship Contribution</p>
+     <p>   Sponsored by - <strong>Indian Writing Instruments Private Limited</strong></p>
+
+    <a href="https://drive.google.com/file/d/1fgzAEe4nNcjvFLXoUR-roSQNwVkwo1ns/view?usp=drive_link" target="_blank" class="btn btn-success btn-sm mt-2">View Certificate</a>
+  </div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+  <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+    <!-- Google Logo -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" 
+         alt="Google Logo" 
+         width="80" 
+         class="mb-3">
+
+    <h5 class="mt-3">Google Cybersecurity Certificate</h5>
+    <p class="small">Credential in Cybersecurity Fundamentals</p>
+    <a href="https://drive.google.com/file/d/1zKroW2xsUJuh3ChYES9lvv7HRpQyK9x9/view?usp=drive_link" 
+       target="_blank" 
+       class="btn btn-primary btn-sm mt-2">View Certificate</a>
+  </div>
+</div>
+
+
+
+<div class="col-lg-4 col-md-6">
+  <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+    <i class="bi bi-cpu text-primary display-5"></i>
+    <h5 class="mt-3">NVIDIA Deep Learning</h5>
+    <p class="small">AI & Deep Learning specialization</p>
+    <a href="https://drive.google.com/file/d/1NrWODh4gM7NFgRjOk000pzuQ28ODsG30/view?usp=drive_link" target="_blank" class="btn btn-primary btn-sm mt-2">View Certificate</a>
+  </div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+  <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+    <i class="bi bi-trophy-fill text-warning display-5"></i>
+    <h5 class="mt-3">IEEE Appathon 2.0</h5>
+    <p class="small">Certificate of Participation & Innovation</p>
+    <a href="https://drive.google.com/file/d/11unC_vrCzTEDfxVebpT6-AiDNK86s1eI/view?usp=drive_link" 
+       target="_blank" 
+       class="btn btn-warning btn-sm mt-2">
+       View Certificate
+    </a>
+  </div>
+</div>
+
+
+
+
+      <div class="col-lg-4 col-md-6">
+        <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+          <i class="bi bi-code-slash text-success display-5"></i>
+          <h5 class="mt-3">HTML, CSS & JavaScript</h5>
+          <p class="small">Frontend development fundamentals</p>
+          <a href="https://drive.google.com/file/d/145uysXyMCo4Ydgtx451CuRl2T9uPcw6L/view?usp=drive_link" target="_blank" class="btn btn-success btn-sm mt-2">View Certificate</a>
+        </div>
+      </div>
+
+
+
+      <div class="col-lg-4 col-md-6">
+        <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+          <i class="bi bi-terminal-fill text-warning display-5"></i>
+          <h5 class="mt-3">C++ Programming</h5>
+          <p class="small">The Complete Introduction to C++</p>
+          <a href="https://drive.google.com/file/d/1dU0R39qprYDFZD5kCOns92JNFEKdneD-/view?usp=drive_link" target="_blank" class="btn btn-warning btn-sm mt-2">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+          <i class="bi bi-cup-hot-fill text-info display-5"></i>
+          <h5 class="mt-3">Java Training</h5>
+          <p class="small">Complete Course for Beginners</p>
+          <a href="https://drive.google.com/file/d/186MGebM1paPnwhtJUF4VorL7GMWS1hRB/view?usp=drive_link" target="_blank" class="btn btn-info btn-sm mt-2">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+          <i class="bi bi-currency-bitcoin text-dark display-5"></i>
+          <h5 class="mt-3">Blockchain A-Z</h5>
+          <p class="small">Build a Blockchain, Crypto + ChatGPT Prize</p>
+          <a href="https://drive.google.com/file/d/1o9_0hjbVWIaLgmPDISbQx8VPthLhg4CQ/view?usp=sharing" target="_blank" class="btn btn-dark btn-sm mt-2">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+          <i class="bi bi-lightning-fill text-primary display-5"></i>
+          <h5 class="mt-3">React.js</h5>
+          <p class="small">The Complete React.js Course for Beginners</p>
+          <a href="https://drive.google.com/file/d/16XtGVYkvw4_0h7n8OrnOK1Rzj-Dm1h_t/view?usp=drive_link" target="_blank" class="btn btn-primary btn-sm mt-2">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="achievement-card shadow-sm p-4 rounded text-center h-100">
+          <i class="bi bi-database-fill text-success display-5"></i>
+          <h5 class="mt-3">MySQL for Beginners</h5>
+          <p class="small">Complete Training for Database Fundamentals</p>
+          <a href="https://drive.google.com/file/d/1diix9g6wWzG6kTLVygDV8_RlodiAxPbV/view?usp=drive_link" target="_blank" class="btn btn-success btn-sm mt-2">View Certificate</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /Achievements Section -->
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Let’s discuss how I can help on your next project.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+          <div class="col-lg-5">
+            <div class="info-wrap">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Address</h3>
+                  <p>Prabhat Road, Deccan, Pune</p>
+                </div>
+              </div>
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Call</h3>
+                  <p>+91 9359885348</p>
+                </div>
+              </div>
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p>adityakalaskar9596@gmail.com</p>
+                </div>
+              </div>
+
+              <!-- Optional: Update map to Pune if you have an embed link -->
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.1989570218304!2d73.831!3d18.520!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf02b5d3c3f3%3A0x0000000000000000!2sDeccan%20Gymkhana%2C%20Pune!5e0!3m2!1sen!2sin!4v1710000000000"
+                frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+           <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+  <!-- Required by Web3Forms -->
+  <input type="hidden" name="access_key" value="4f1b951c-37ff-40b7-b3c8-5538f2913dbb" />
+  <input type="hidden" name="subject" value="New message from Aditya’s Portfolio" />
+  <input type="hidden" name="from_name" value="Aditya Kalaskar Portfolio" />
+  <!-- Honeypot (spam trap) -->
+  <input type="checkbox" name="botcheck" class="d-none" tabindex="-1" autocomplete="off" style="display:none;" />
+
+  <div class="row gy-4">
+    <div class="col-md-6">
+      <label for="name-field" class="pb-2">Your Name</label>
+      <input type="text" name="name" id="name-field" class="form-control" required>
+    </div>
+
+    <div class="col-md-6">
+      <label for="email-field" class="pb-2">Your Email</label>
+      <input type="email" class="form-control" name="email" id="email-field" required>
+    </div>
+
+    <div class="col-md-12">
+      <label for="subject-field" class="pb-2">Subject</label>
+<input type="text" class="form-control" name="subject" id="subject-field" required>
+    </div>
+
+    <div class="col-md-12">
+      <label for="message-field" class="pb-2">Message</label>
+      <textarea class="form-control" name="message" rows="10" id="message-field" required></textarea>
+    </div>
+
+    <div class="col-md-12 text-center">
+      <div class="loading" style="display:none;">Loading</div>
+      <div class="error-message" style="display:none;"></div>
+      <div class="sent-message" style="display:none;">Your message has been sent. Thank you!</div>
+
+      <button type="submit">Send Message</button>
+    </div>
+  </div>
+</form>
+          </div><!-- End Contact Form -->
+        </div>
+      </div>
+    </section>
+    <!-- /Contact Section -->
+  </main>
+
+<footer id="footer" class="footer position-relative light-background">
+  <div class="container text-center">
+    <p class="mb-2">
+      © <span id="year"></span> . All Rights Reserved.
+    </p>
+    <p class="small mb-0">
+      Designed & Built with ❤️ by <strong>Aditya Kalaskar</strong>
+    </p>
+  </div>
+</footer>
+
+<script>
+  // Auto-update year
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safeguarding Products through Blockchain</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f8f9fa;
+      animation: fadeIn 1s ease-in;
+    }
+
+    /* Card Container */
+    .portfolio-card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 30px;
+      animation: slideUp 0.8s ease;
+    }
+
+    /* Title */
+    .portfolio-title h2 {
+      font-weight: 700;
+      color: #333;
+      animation: fadeInDown 1s ease;
+    }
+    .portfolio-title p {
+      font-size: 1.1rem;
+      animation: fadeIn 1.2s ease;
+    }
+
+    /* Image */
+    .portfolio-details-slider img {
+      transition: transform 0.4s, box-shadow 0.4s;
+      animation: zoomIn 1s ease;
+    }
+    .portfolio-details-slider img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Sponsor Badge */
+    .sponsor-badge {
+      display: inline-block;
+      background: linear-gradient(90deg, #00b4d8, #0077b6);
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      animation: fadeInUp 1.5s ease;
+    }
+
+    /* Info + Description */
+    .portfolio-info, 
+    .portfolio-description {
+      animation: fadeInUp 1.4s ease;
+    }
+
+    /* Button */
+    .btn-custom {
+      border-radius: 50px;
+      padding: 10px 20px;
+      transition: all 0.3s ease;
+      animation: fadeInUp 1.5s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes zoomIn {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<main id="main">
+  <section class="portfolio-details my-5">
+    <div class="container">
+
+      <!-- Back Button on Top -->
+      <div class="mb-4">
+        <a href="index.html#portfolio" class="btn btn-secondary btn-custom">
+          <i class="bi bi-arrow-left"></i> Back to Portfolio
+        </a>
+      </div>
+
+      <div class="portfolio-card">
+        <!-- Title -->
+        <div class="portfolio-title text-center my-4">
+          <h2>Blockchain Product Authentication</h2>
+          <p class="text-muted">Safeguarding Products Through Blockchain</p>
+        </div>
+
+        <!-- Image -->
+        <div class="portfolio-details-slider text-center mb-4">
+          <img src="assets/img/portfolio/branding-1.jpg" class="img-fluid rounded" alt="Blockchain" width="300">
+        </div>
+
+    <!-- Document Link -->
+<div class="text-center mb-3">
+  <a href="https://drive.google.com/file/d/1fgzAEe4nNcjvFLXoUR-roSQNwVkwo1ns/view?usp=drive_link" 
+     target="_blank" 
+     class="doc-link">
+    📄 View Document
+  </a>
+</div>
+
+<!-- Sponsor -->
+<div class="text-center mb-4">
+  <span class="sponsor-badge">
+    Sponsored by - <strong>Indian Writing Instruments Private Limited</strong>
+  </span>
+</div>
+
+
+        <!-- Project Info -->
+        <div class="portfolio-info mb-4">
+          <h3>Project Information</h3>
+          <ul>
+            <li><strong>Tech Stack:</strong> Solidity, Ethereum, Web3.js, Smart Contracts, MetaMask Integration, Ganache</li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/adicodingworld/Final-year-project.git" target="_blank">View Repository</a></li>
+          </ul>
+        </div>
+
+        <!-- Description -->
+       <div class="portfolio-description">
+          <h3>About the Project</h3>
+          <p>
+            <strong>Safeguarding Products Through Blockchain</strong> is a decentralized system that ensures 
+            product authenticity and protects consumers from counterfeit goods. Each product is registered 
+            on the <strong>Ethereum blockchain</strong> with a unique, immutable identity, eliminating the risk 
+            of tampering or duplication and enabling <strong>100% transparent supply chain tracking</strong>.
+          </p>
+          <p>
+            Consumers can instantly verify authenticity by scanning a <strong>QR code</strong>, which checks 
+            product details against the blockchain ledger. This helps buyers avoid counterfeit products and 
+            enables manufacturers to <strong>reduce brand duplication risks by up to 70%</strong>.
+          </p>
+          <p>
+            The platform integrates with <strong>MetaMask</strong> for secure wallet-based authentication and 
+            utilizes <strong>smart contracts</strong> to automate product registration and verification. 
+          </p>
+
+          <h4>Key Features:</h4>
+          <ul>
+            <li><strong>Ethereum-based smart contracts</strong> for secure and transparent product registration</li>
+            <li><strong>QR code-based verification</strong> for instant authenticity checks</li>
+            <li>Immutable blockchain ledger preventing tampering and fraud</li>
+            <li>Seamless <strong>MetaMask wallet integration</strong> for authentication</li>
+            <li>Enhanced protection against counterfeit products, boosting consumer trust</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

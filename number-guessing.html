@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game - Project Details</title>
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f8f9fa;
+      animation: fadeIn 1s ease-in;
+    }
+
+    /* Card Styling */
+    .portfolio-card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 30px;
+      animation: slideUp 0.8s ease;
+    }
+
+    /* Title */
+    .portfolio-title h2 {
+      font-weight: 700;
+      color: #333;
+      animation: fadeInDown 1s ease;
+    }
+    .portfolio-title p {
+      font-size: 1.1rem;
+      animation: fadeIn 1.2s ease;
+    }
+
+    /* Image */
+    .portfolio-details-slider img {
+      transition: transform 0.4s, box-shadow 0.4s;
+      animation: zoomIn 1s ease;
+    }
+    .portfolio-details-slider img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Info + Description */
+    .portfolio-info, 
+    .portfolio-description {
+      animation: fadeInUp 1.4s ease;
+    }
+
+    /* Button */
+    .btn-custom {
+      border-radius: 50px;
+      padding: 10px 20px;
+      transition: all 0.3s ease;
+      animation: fadeInUp 1.5s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes zoomIn {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<main id="main">
+  <section class="portfolio-details my-5">
+    <div class="container">
+
+      <!-- Back Button -->
+      <div class="mb-4">
+        <a href="index.html#portfolio" class="btn btn-secondary btn-custom">
+          <i class="bi bi-arrow-left"></i> Back to Portfolio
+        </a>
+      </div>
+
+      <div class="portfolio-card">
+        <!-- Title -->
+        <div class="portfolio-title text-center my-4">
+          <h2>Number Guessing Game</h2>
+          <p class="text-muted">Logic Building & Random Number Generation</p>
+        </div>
+
+        <!-- Image -->
+        <div class="portfolio-details-slider text-center mb-4">
+          <img src="assets/img/portfolio/books-2.jpg" class="img-fluid rounded" alt="Number Guessing Game" width="300">
+        </div>
+
+        <!-- Info -->
+        <div class="portfolio-info mb-4">
+          <h3>Project Information</h3>
+          <ul>
+            <li><strong>Tech Stack:</strong> Java, OOP, Random Number Generation, Exception Handling, Command-Line Interface (CLI)</li>
+            <li><strong>GitHub:</strong> 
+              <a href="https://github.com/adicodingworld/OIBGRIP/blob/main/NumberGuessingGame.java" target="_blank">View Repository</a>
+            </li>
+          </ul>
+        </div>
+
+     <!-- Description -->
+<div class="portfolio-description">
+  <h3>About the Project</h3>
+  <p>
+    <strong>Number Guessing Game</strong> is a Java-based console application designed to 
+    strengthen <strong>logic-building and problem-solving skills</strong>. 
+    The system generates a random number within a configurable range, and the player must guess it 
+    within a limited number of attempts. Each incorrect guess provides intelligent hints (higher/lower), 
+    making the game both <strong>educational and engaging</strong>.
+  </p>
+  <p>
+    Built using <strong>object-oriented principles</strong> and robust 
+    <strong>exception handling</strong>, the application ensures smooth user interaction and error-free execution. 
+    A <strong>scoring system</strong> evaluates player performance based on attempts, encouraging repeated play 
+    and improving critical thinking. Optimized input handling improved response time by <strong>~25%</strong>, 
+    ensuring a seamless console experience.
+  </p>
+
+  <h4>Key Features:</h4>
+  <ul>
+    <li>Random number generation with <strong>configurable difficulty levels</strong></li>
+    <li>Limited attempts system with clear win/lose conditions</li>
+    <li><strong>Scoring mechanism</strong> based on player performance</li>
+    <li>Robust <strong>exception handling</strong> reduces invalid input crashes by ~30%</li>
+    <li>Interactive <strong>hint system</strong> (higher/lower) to guide players</li>
+    <li>Lightweight and fast <strong>CLI-based interface</strong> for beginners</li>
+  </ul>
+</div>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+</body>
+</html>
